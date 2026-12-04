@@ -1,6 +1,6 @@
 export const site = {
   email: 'lolakunbi.edits@gmail.com',
-  instagram: 'randomlylola',
+  instagram: 'lolaeditshq',
   bookingUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSd_Y0isOJQ_NJTrJGXCHHUHB43TqP2OhUuUzqk_V5XM-4nFZA/viewform',
   // Create a free form at formspree.io and paste its address here, e.g. 'https://formspree.io/f/abcdwxyz'.
   // While empty, the contact form opens the visitor's email app instead.
