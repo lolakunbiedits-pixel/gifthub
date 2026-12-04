@@ -29,7 +29,7 @@ export default function App() {
   const location = useLocation()
   useEffect(() => {
     const page = titles[location.pathname]
-    document.title = page ? `${page} | Lola Kunbi Edits` : 'Lola Kunbi Edits | Videos worth watching'
+    document.title = page ? `${page} | The Lola Edits` : 'The Lola Edits | Youtube Video Editor'
   }, [location.pathname])
   return (
     <ShopProvider>
